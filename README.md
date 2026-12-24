@@ -16,7 +16,7 @@ Ga naar [**Releases**](../../releases/latest) en kies de zip voor jouw computer.
 1. Pak de zip uit en dubbelklik op *Raid 44*. De Mac zegt dat hij de maker niet kent; klik op *Gereed*.
 2. Open *Systeeminstellingen > Privacy en beveiliging*, blader omlaag en klik op *Open toch*. Dat hoeft maar één keer.
 
-**Windows** (10 of 11, videokaart met DirectX 12) — volgt binnenkort
+**Windows** (10 of 11, videokaart met DirectX 12)
 1. Pak de zip helemaal uit en start *Raid44.exe*.
 2. Zegt Windows dat je pc beschermd is? Klik op *Meer informatie > Toch uitvoeren*.
 
